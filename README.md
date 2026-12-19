@@ -111,6 +111,29 @@ The regulator checks that proper KYC verification was performed by looking up th
 
 ---
 
+## 🤖 Use MinKYC from an AI agent (MCP)
+
+The `mcp/` server exposes MinKYC to any MCP-capable agent - read-only, no tool can sign transactions or move funds.
+
+| Tool | What it does |
+| --- | --- |
+| `minkyc_overview` | What MinKYC is + where the code lives |
+| `minkyc_cli_reference` | CLI commands and when to use them |
+| `minkyc_identity_status` | Reads the on-chain identity PDA via the CLI |
+| `minkyc_support` | Sponsors / Ko-fi / crypto support links |
+
+```bash
+cd mcp && npm install && npm run build
+```
+
+```json
+{ "mcpServers": { "minkyc": { "command": "node", "args": ["/absolute/path/to/MinKYC/mcp/dist/index.js"] } } }
+```
+
+See `mcp/README.md` for details.
+
+---
+
 ## 🏗️ Technical Architecture
 
 ### Identity Storage

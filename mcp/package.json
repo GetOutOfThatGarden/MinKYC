@@ -1,0 +1,31 @@
+{
+  "name": "@getoutofthatgarden/minkyc-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for MinKYC - read-only agent access to MinKYC context, CLI reference, identity status, and support options",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "minkyc-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
