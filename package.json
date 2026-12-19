@@ -1,5 +1,6 @@
 {
   "license": "ISC",
+  "funding": "https://github.com/sponsors/GetOutOfThatGarden",
   "scripts": {
     "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
     "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check"

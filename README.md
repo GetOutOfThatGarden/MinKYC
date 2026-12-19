@@ -1,6 +1,7 @@
 # MinKYC — Universal Privacy-Preserving KYC
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/GetOutOfThatGarden)
 
 **MinKYC is the privacy-first compliance layer for the global mobile ecosystem.**
 
@@ -144,6 +145,17 @@ This project was built for:
 
 **Program ID (Devnet):** `9zzT4KdUh7TEtiR8ioTMhDLWDa4c6ymzAjQsYYfvc3h1`
 **AgentWallet Default Address:** `AmhTt5Cfk69MUi3q1ySwHn6mndUHJ1gD3Boi5ngWd2BS`
+
+---
+
+## Support
+
+If MinKYC saved you time, a ⭐ on the repo helps others find it - and sponsoring
+keeps it maintained and fixed.
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/GetOutOfThatGarden)
+
+Free and open source either way - thank you.
 
 ---
 
